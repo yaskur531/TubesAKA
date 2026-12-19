@@ -4,9 +4,25 @@ Tugas Besar Analisis Kompleksitas Algoritma
 
 **Analisis Perbandingan Kompleksitas Waktu Algoritma Naive String Matching Iteratif dan Rekursif dalam Pencarian Kategori Destinasi Wisata**
 
+## Cara tercepat (Windows)
+
+Dobel klik **`run.bat`**. Skrip ini membuat lingkungan Python, memasang paket, membangun tampilan web, menjalankan server dan membuka browser di http://127.0.0.1:8000 secara otomatis.
+
+Prasyarat: Python 3.11 atau lebih baru (centang *Add python.exe to PATH* saat instalasi) dan Node.js 22.12 atau lebih baru. Pertama kali dijalankan butuh internet dan beberapa menit. Setelah itu server langsung menyala. Biarkan jendelanya terbuka selama web dipakai.
+
+## Kelompok 4
+
+| Nama | NIM |
+|---|---|
+| [Nama anggota 1] | [NIM] |
+| [Nama anggota 2] | [NIM] |
+| [Nama anggota 3] | [NIM] |
+
 ## Menjalankan di Windows
 
 Buka PowerShell di folder tourism-finder. Gunakan Python 3.11 atau lebih baru dan Node.js 22.12 atau lebih baru dengan npm. Pengujian proyek memakai Python 3.14.2 dan Node 26.13.1. Instalasi pertama memerlukan internet.
+
+Jika `py` tidak dikenali, ganti `py` dengan `python`.
 
 ```powershell
 py -m venv .venv
