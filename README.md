@@ -14,9 +14,9 @@ Prasyarat: Python 3.11 atau lebih baru (centang *Add python.exe to PATH* saat in
 
 | Nama | NIM |
 |---|---|
-| [Nama anggota 1] | [NIM] |
-| [Nama anggota 2] | [NIM] |
-| [Nama anggota 3] | [NIM] |
+| YAZID YASKUR M | 109082500078 |
+| HANIF RIZKI SALAM | 109082500058 |
+| CHRISTIAN DAVID | 109082500043 |
 
 ## Menjalankan di Windows
 
