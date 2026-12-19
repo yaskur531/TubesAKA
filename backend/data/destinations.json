@@ -1,0 +1,202 @@
+[
+  {
+    "nama": "Raja Ampat",
+    "deskripsi": "Dari puncak Piaynemo, gugusan pulau karst terlihat di antara laguna biru. Perahu kecil mengantar pengunjung ke pantai berpasir putih dan terumbu karang."
+  },
+  {
+    "nama": "Gunung Bromo",
+    "deskripsi": "Matahari terbit menyingkap lautan pasir di kaki Gunung Bromo. Di belakang kerucut gunung ini, puncak Gunung Semeru tampak menjulang."
+  },
+  {
+    "nama": "Candi Borobudur",
+    "deskripsi": "Relief di lorong Candi Borobudur mengisahkan perjalanan spiritual dalam budaya Buddha. Dari teras atas, deretan stupa membingkai perbukitan Menoreh."
+  },
+  {
+    "nama": "Pulau Komodo",
+    "deskripsi": "Jalur di hutan musim Pulau Komodo melewati padang rumput tempat rusa mencari makan. Pengunjung berjalan bersama pemandu untuk melihat komodo."
+  },
+  {
+    "nama": "Danau Toba",
+    "deskripsi": "Danau Toba mengisi kaldera purba di dataran tinggi Sumatra. Dari tepi danau, kapal penumpang berlayar menuju desa-desa di Pulau Samosir."
+  },
+  {
+    "nama": "Air Terjun Tumpak Sewu",
+    "deskripsi": "Puluhan aliran air terjun membentuk tirai melingkar di dinding lembah. Gardu pandang di atas tebing memperlihatkan seluruh bentang Air Terjun Tumpak Sewu."
+  },
+  {
+    "nama": "Pantai Kuta",
+    "deskripsi": "Pantai Kuta merupakan pantai terkenal di Bali. Wisatawan sering mengunjungi pantai ini untuk menikmati matahari terbenam."
+  },
+  {
+    "nama": "Pantai Parangtritis",
+    "deskripsi": "Angin laut menggerakkan butiran pasir di sekitar Pantai Parangtritis. Saat senja, jejak roda bendi memanjang di sepanjang pantai."
+  },
+  {
+    "nama": "Pantai Pandawa",
+    "deskripsi": "Jalan menuju Pantai Pandawa membelah tebing kapur berukir patung. Di tepi pantai tersedia kano untuk menjelajahi perairan dangkal."
+  },
+  {
+    "nama": "Danau Beratan",
+    "deskripsi": "Perahu kecil mengitari Danau Beratan di dataran tinggi Bedugul. Pura di tepi danau tampak berbayang di air yang tenang."
+  },
+  {
+    "nama": "Pantai Sanur",
+    "deskripsi": "Jalur sepeda mengikuti garis Pantai Sanur. Pagi hari, cahaya keemasan jatuh di atas perahu jukung yang berlabuh dekat pantai."
+  },
+  {
+    "nama": "Teluk Jimbaran",
+    "deskripsi": "Meja makan berjejer di pasir pantai Jimbaran saat sore. Sajian kuliner pesisirnya berupa ikan bakar, sambal matah dan plecing kangkung."
+  },
+  {
+    "nama": "Pantai Pangandaran",
+    "deskripsi": "Semenanjung Pangandaran memisahkan pantai timur dan pantai barat. Perahu nelayan berwarna cerah berjajar di pantai setelah melaut."
+  },
+  {
+    "nama": "Gunung Rinjani",
+    "deskripsi": "Pendaki Gunung Rinjani menyeberangi sabana sebelum mencapai bibir kaldera. Di bawahnya, Danau Segara Anak mengelilingi anak gunung yang masih aktif."
+  },
+  {
+    "nama": "Gunung Semeru",
+    "deskripsi": "Ranu Kumbolo berada di jalur pendakian Gunung Semeru. Kabut pagi kerap menyelimuti danau di antara lereng gunung ini."
+  },
+  {
+    "nama": "Gunung Prau",
+    "deskripsi": "Dari punggung Gunung Prau, pendaki dapat melihat Gunung Sindoro dan Gunung Sumbing berdampingan di balik awan."
+  },
+  {
+    "nama": "Kawah Ijen",
+    "deskripsi": "Danau asam berwarna toska memenuhi kawah Gunung Ijen. Endapan belerang kuning tampak di sekitar lubang uap."
+  },
+  {
+    "nama": "Gunung Merapi",
+    "deskripsi": "Jejak erupsi Gunung Merapi terlihat di alur sungai berbatu. Museum di kaki gunung menyimpan kisah warga yang tinggal di lerengnya."
+  },
+  {
+    "nama": "Gunung Batur",
+    "deskripsi": "Jalur berbatu lava mengantar pendaki Gunung Batur ke titik pandang di atas danau. Cahaya pagi menyinari kebun di kaki gunung."
+  },
+  {
+    "nama": "Candi Prambanan",
+    "deskripsi": "Menara batu Candi Prambanan menyimpan sejarah kerajaan Hindu di Jawa. Relief Ramayana menghubungkan sejarah bangunan dengan seni pertunjukan setempat."
+  },
+  {
+    "nama": "Desa Penglipuran",
+    "deskripsi": "Gerbang rumah berjajar mengikuti jalan utama Desa Penglipuran. Budaya gotong royong juga tampak dalam cara warga merawat hutan bambu."
+  },
+  {
+    "nama": "Tana Toraja",
+    "deskripsi": "Atap tongkonan yang melengkung menjadi ciri budaya Toraja. Ukiran pada rumah adat merekam hubungan keluarga dan nilai budaya setempat."
+  },
+  {
+    "nama": "Ubud",
+    "deskripsi": "Galeri lukis dan panggung tari memenuhi pusat Ubud. Pasar seni mempertemukan wisatawan dengan perajin yang meneruskan budaya lokal."
+  },
+  {
+    "nama": "Pura Ulun Danu Beratan",
+    "deskripsi": "Bangunan suci di tepian Danau Beratan mencerminkan budaya agraris Bali. Saat air naik, pelataran pura terlihat seperti pulau kecil."
+  },
+  {
+    "nama": "Tanah Lot",
+    "deskripsi": "Pura Tanah Lot berdiri di batu karang lepas pantai. Saat surut, jalur berbatu menuju situs budaya ini muncul dari balik ombak."
+  },
+  {
+    "nama": "Pura Uluwatu",
+    "deskripsi": "Pertunjukan kecak di dekat Pura Uluwatu memadukan budaya lisan dan gerak tari dengan latar laut lepas."
+  },
+  {
+    "nama": "Danau Kelimutu",
+    "deskripsi": "Tiga danau kawah di puncak Gunung Kelimutu dipisahkan dinding batu. Warna setiap danau dapat berubah seiring aktivitas vulkanik."
+  },
+  {
+    "nama": "Kawah Putih",
+    "deskripsi": "Di tengah hutan pegunungan Ciwidey, danau kawah ini dikelilingi tanah putih. Kabut tipis sering melintas di atas permukaan danau."
+  },
+  {
+    "nama": "Danau Maninjau",
+    "deskripsi": "Jalan Kelok 44 menuruni perbukitan menuju Danau Maninjau. Dari tikungan atas terlihat permukiman yang mengikuti lekuk danau."
+  },
+  {
+    "nama": "Danau Singkarak",
+    "deskripsi": "Ikan bilih menjadi bagian penting dari kuliner di sekitar Danau Singkarak. Jalur di pesisir danau melewati warung dan dermaga kecil."
+  },
+  {
+    "nama": "Danau Sentani",
+    "deskripsi": "Pulau kecil dan rumah panggung tersebar di Danau Sentani. Festival budaya di tepi danau menghadirkan tarian di atas perahu."
+  },
+  {
+    "nama": "Taman Nasional Komodo",
+    "deskripsi": "Sabana dan hutan musim menjadi habitat komodo. Di teluk yang terlindung, hutan mangrove tumbuh di sepanjang pantai."
+  },
+  {
+    "nama": "Air Terjun Gitgit",
+    "deskripsi": "Jalan setapak menuju Air Terjun Gitgit melintasi kebun warga. Suara air terjun terdengar sebelum alirannya terlihat di antara pepohonan."
+  },
+  {
+    "nama": "Sipiso-piso",
+    "deskripsi": "Air terjun Sipiso-piso jatuh dari tebing tinggi di dekat Tongging. Dari gardu pandang, pengunjung bisa melihat Danau Toba di seberang lembah."
+  },
+  {
+    "nama": "Madakaripura",
+    "deskripsi": "Aliran air terjun membasahi jalan masuk ngarai Madakaripura. Di ujung jalur terdapat air terjun utama yang dikelilingi dinding batu tinggi."
+  },
+  {
+    "nama": "Lawang Sewu",
+    "deskripsi": "Lorong panjang dan jendela kaca patri menandai bekas kantor kereta api ini. Pameran sejarah di dalamnya memuat foto dan arsip perkeretaapian."
+  },
+  {
+    "nama": "Kota Tua Jakarta",
+    "deskripsi": "Gedung di sekitar Taman Fatahillah menjadi saksi sejarah Batavia. Pengunjung bisa bersepeda dari satu museum sejarah ke museum lainnya."
+  },
+  {
+    "nama": "Fort Rotterdam",
+    "deskripsi": "Benteng di dekat pelabuhan Makassar ini menyimpan sejarah Kerajaan Gowa. Koleksi Museum La Galigo memperkenalkan budaya maritim Sulawesi."
+  },
+  {
+    "nama": "Ratu Boko",
+    "deskripsi": "Gerbang batu di atas bukit menjadi pintu masuk situs sejarah Ratu Boko. Sisa kolam dan pendapa tersebar di halaman luas."
+  },
+  {
+    "nama": "Museum Fatahillah",
+    "deskripsi": "Bekas balai kota ini memamerkan sejarah Jakarta melalui peta lama, perabot dan artefak. Ruang bawah tanah menyimpan jejak sejarah kolonial."
+  },
+  {
+    "nama": "Hutan Monyet Ubud",
+    "deskripsi": "Kera ekor panjang hidup di hutan sekitar pura Padangtegal. Jembatan batu menghubungkan jalur di bawah kanopi hutan."
+  },
+  {
+    "nama": "Tanjung Puting",
+    "deskripsi": "Klotok menyusuri Sungai Sekonyer menuju hutan rawa. Orangutan berpindah di antara tajuk pohon, sementara bekantan mencari daun di tepi hutan."
+  },
+  {
+    "nama": "Taman Nasional Baluran",
+    "deskripsi": "Jalan menuju Savana Bekol menembus hutan musim dan hutan hijau sepanjang tahun. Rusa sering terlihat di dekat batas hutan."
+  },
+  {
+    "nama": "Kebun Raya Bogor",
+    "deskripsi": "Koleksi pohon tropis membentuk suasana hutan di pusat Bogor. Jalur teduh menghubungkan taman palem dengan kolam teratai."
+  },
+  {
+    "nama": "Jalan Malioboro",
+    "deskripsi": "Selepas berbelanja batik, pengunjung bisa mencicipi kuliner khas Yogyakarta di sekitar Malioboro. Pilihan kuliner malamnya mencakup gudeg dan sate ayam."
+  },
+  {
+    "nama": "Pasar Beringharjo",
+    "deskripsi": "Aroma rempah memenuhi lorong pasar bersejarah ini. Penjual pecel dan jenang menawarkan kuliner tradisional sejak pagi."
+  },
+  {
+    "nama": "Pasar Terapung Lok Baintan",
+    "deskripsi": "Pedagang membawa buah dan kuliner Banjar dengan jukung di Sungai Martapura. Transaksi antarkapal berlangsung sejak fajar."
+  },
+  {
+    "nama": "Jam Gadang",
+    "deskripsi": "Menara jam di pusat Bukittinggi menjadi penanda sejarah kota. Di dekatnya, Pasar Atas menawarkan kerajinan dan kuliner Minangkabau."
+  },
+  {
+    "nama": "Nusa Penida",
+    "deskripsi": "Tebing kapur di Pantai Kelingking menjorok ke laut biru. Dari atas tebing terlihat lengkung pantai di dasar teluk."
+  },
+  {
+    "nama": "Pulau Padar",
+    "deskripsi": "Dari puncak bukit Pulau Padar terlihat tiga teluk dengan warna pasir berbeda. Jalan setapak menanjak dari pantai melewati padang rumput."
+  }
+]
